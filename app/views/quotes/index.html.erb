@@ -13,7 +13,7 @@
   </div>
   <%= turbo_frame_tag Quote.new do %>
   <% end %>
-  <%= turbo_stream_from 'quotes'%>
+  <%= turbo_stream_from current_company, 'quotes'%>
   <%= turbo_frame_tag 'quotes' do %>
     <%= render @quotes %>
   <% end %>
