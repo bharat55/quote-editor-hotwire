@@ -1,0 +1,5 @@
+<%= turbo_stream.append 'quotes' do %>
+    <%= render @quote %>
+<% end %>
+<%= turbo_stream.remove 'new_quote' do %>
+<% end %>
