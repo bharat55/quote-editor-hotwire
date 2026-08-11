@@ -12,6 +12,9 @@
                  %>
   </div>
   <%= turbo_frame_tag Quote.new do %>
+    <% if @quotes.none? %>
+      <%= render "quotes/empty_state" %>
+    <% end %>
   <% end %>
   <%= turbo_stream_from current_company, 'quotes'%>
   <%= turbo_frame_tag 'quotes' do %>
